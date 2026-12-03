@@ -1,0 +1,9 @@
+# Внешних зависимостей нет: пайплайн написан только на стандартной библиотеке
+# Python 3.10+ (csv, json, pathlib, argparse, html). Файл нужен, чтобы
+# окружение воспроизводилось одной командой и это было видно явно:
+#
+#   python3 -m pip install -r requirements.txt
+#
+# Тесты — стандартный unittest, тоже без зависимостей:
+#
+#   python3 -m unittest discover -s tests -v
